@@ -70,7 +70,7 @@ ukrainian_news_dwh/
 ### 1. Clone and configure
 
 ```bash
-git clone <your-repo>
+git clone https://github.com/bhdn-BB/manipulative-news-dwh.git
 cd ukrainian_news_dwh
 cp .env.example .env
 # Edit .env — change passwords and Fernet key
